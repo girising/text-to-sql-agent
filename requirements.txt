@@ -1,0 +1,17 @@
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+pydantic==2.9.2
+
+# LangGraph + LangChain
+langgraph==0.2.38
+langchain-openai==0.2.9
+langchain-core==0.3.17
+
+# OpenAI
+openai==1.54.3
+
+# Vector DB
+chromadb==0.5.18
+
+# Utilities
+python-dotenv==1.0.1

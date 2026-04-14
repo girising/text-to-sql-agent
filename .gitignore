@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.db
+chroma_db/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
